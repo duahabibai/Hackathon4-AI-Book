@@ -30,9 +30,9 @@ const config = {
       ({
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
-          // Please change this to your repo. For example: https://github.com/facebook/docusaurus/
+          // Please change this to your repo. For example: https://github.com/duahabibai/
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/duahabibai/tree/main/packages/create-docusaurus/templates/shared/',
         },
         blog: false, // Blog disabled
         theme: {
@@ -67,7 +67,7 @@ const config = {
             className: 'button button--primary margin-right--sm signin-btn', // Custom class for styling
           },
           {
-            href: 'https://github.com/Muhammad-Sufyan-SBR/Hackathon-Humanoid-Robotics-Book',
+            href: 'https://github.com/duahabibai',
             label: 'GitHub',
             position: 'right',
           },
@@ -87,18 +87,46 @@ const config = {
                 label: 'Module 1',
                 to: '/docs/module1',
               },
+              {
+                label: 'Module 2',
+                to: '/docs/module2',
+              },
+              {
+                label: 'Module 3',
+                to: '/docs/module3',
+              },
+              {
+                label: 'Module 4',
+                to: '/docs/module4',
+              },
+              {
+                label: 'Module 5',
+                to: '/docs/module5',
+              },
+              {
+                label: 'Module 6',
+                to: '/docs/module6',
+              },
+              {
+                label: 'Module 7',
+                to: '/docs/module7',
+              },
+              {
+                label: 'Module 8',
+                to: '/docs/module8',
+              },
             ],
           },
           {
-            title: 'Community',
+            title: 'Dua Habib',
             items: [
               {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
+                label: 'GitHub',
+                href: 'https://github.com/duahabibai',
               },
               {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
+                label: 'LinkedIn',
+                href: 'https://www.linkedin.com/in/duahabibai/',
               },
             ],
           },
@@ -107,12 +135,12 @@ const config = {
             items: [
               {
                 label: 'GitHub',
-                href: 'https://github.com/facebook/docusaurus',
+                href: 'https://github.com/duahabibai',
               },
             ],
           },
         ],
-        copyright: `<span class="neon-text">Made with ❤️ by Muhammad Sufiyan</span>`,
+        copyright: `<span class="neon-text">Made with ❤️ by Dua Habib</span>`,
       },
       prism: {
         theme: lightCodeTheme,

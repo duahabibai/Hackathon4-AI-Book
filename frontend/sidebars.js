@@ -10,6 +10,11 @@ const sidebars = {
         'module1',
         'module2',
         'module3',
+        'module4',
+        'module5',
+        'module6',
+        'module7',
+        'module8',
       ],
       collapsible: false, // Keep modules always visible
     },

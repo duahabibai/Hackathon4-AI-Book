@@ -79,8 +79,28 @@ function BookChapters() {
           },
           {
             title: 'Module 4: Visual Navigation',
-            desc: 'Advanced SLAM, perception, and path planning (Coming Soon).',
-            link: '#'
+            desc: 'Advanced SLAM, perception, and path planning ',
+            link: '/docs/module4'
+          },
+          {
+            title: 'Module 5: Advanced Robotics',
+            desc: 'Exploring advanced topics in robotics.',
+            link: '/docs/module5'
+          },
+          {
+            title: 'Module 6: Real-world Applications',
+            desc: 'Case studies of robots in the real world.',
+            link: '/docs/module6'
+          },
+          {
+            title: 'Module 7: Humanoid Robotics',
+            desc: 'Deep dive into humanoid robots.',
+            link: '/docs/module7'
+          },
+          {
+            title: 'Module 8: Ethical Considerations',
+            desc: 'Ethical implications and societal impact of AI and robotics.',
+            link: '/docs/module8'
           }
         ].map((item, idx) => (
           <div className="col col--3" key={idx}>
